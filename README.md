@@ -5,7 +5,7 @@
       <h3> Software Engineer | Product Development & IT Instructor </h3>
       <p>
         <a href="https://linkedin.com/in/kavinda-deshan-thennakoon" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kavinda-deshan-265304214" height="30" width="40" /></a>
-        <a href="https://medium.com/@tkdeshan1103" target="blank"><img align="center" src="https://github.com/tkdeshan/tkdeshan/blob/main/logo/medium.png" alt="medium" height="30" width="40"/></a>
+        <!-- <a href="https://medium.com/@tkdeshan1103" target="blank"><img align="center" src="https://github.com/tkdeshan/tkdeshan/blob/main/logo/medium.png" alt="medium" height="30" width="40"/></a> -->
       </p>
     </td>
    
